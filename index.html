@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/ui/favicon.svg" type="image/svg+xml">
   <title>暮光照相馆：未显影的第六张</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="guidance-fix.css">
+  <link rel="stylesheet" href="guidance-fix.css?v=1.2.0">
   <link rel="stylesheet" href="paywall.css">
 </head>
 <body>
@@ -49,6 +49,7 @@
         <span id="save-indicator" class="save-indicator">已保存</span>
       </div>
       <button id="journal-btn" class="icon-btn text-btn">暗房笔记</button>
+      <button id="casefile-btn" class="icon-btn text-btn">人物旧案</button>
       <button id="support-btn" class="icon-btn text-btn">支持作者 1元</button>
       <button id="game-audio-btn" class="icon-btn" title="切换音效" aria-label="切换音效">♪</button>
       <button id="game-settings-btn" class="icon-btn" title="设置" aria-label="设置">⚙</button>
@@ -73,9 +74,13 @@
             <small>当前目标</small>
             <h2 id="objective-title">校准旧相机</h2>
           </div>
-          <button id="hint-btn" class="hint-main-btn">咔嗒提示</button>
+          <div class="task-tools">
+            <button id="focus-layout-btn" class="focus-layout-btn" type="button" aria-pressed="true">展开场景</button>
+            <button id="hint-btn" class="hint-main-btn">咔嗒提示</button>
+          </div>
         </div>
         <p id="objective-desc" class="objective-desc"></p>
+        <section id="story-context" class="story-context" aria-live="polite"></section>
         <section id="task-guide" class="task-guide" aria-live="polite" hidden></section>
         <div id="puzzle-root" class="puzzle-root"></div>
         <div class="task-actions">
@@ -111,6 +116,6 @@
   <script src="audio.js"></script>
   <script src="paywall.js"></script>
   <script src="game.js"></script>
-  <script src="guidance-fix.js"></script>
+  <script src="guidance-fix.js?v=1.2.0"></script>
 </body>
 </html>
